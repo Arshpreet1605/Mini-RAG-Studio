@@ -23,7 +23,42 @@ An interactive Retrieval-Augmented Generation (RAG) application that enables use
 - HuggingFace Embeddings
 - FAISS
 - ChromaDB
+## 🏗️ Architecture
 
+```mermaid
+flowchart TD
+
+A[📄 Upload PDF] --> B[PyPDFLoader]
+B --> C[Recursive Character Text Splitter]
+
+C --> D[HuggingFace Embeddings]
+
+D --> E1[FAISS]
+D --> E2[ChromaDB]
+
+E1 --> F[Similarity Search]
+E2 --> F
+
+F --> G[Relevant Chunks]
+
+G --> H[Prompt Template]
+
+H --> I[Google Gemini]
+
+I --> J[💬 Generated Answer]
+
+J --> K[Conversation History]
+```
+### Workflow
+
+1. Upload a PDF document.
+2. Extract text using **PyPDFLoader**.
+3. Split the text into smaller chunks.
+4. Convert each chunk into vector embeddings using **HuggingFace Embeddings**.
+5. Store embeddings in **FAISS** or **ChromaDB**.
+6. Perform similarity search to retrieve the most relevant chunks.
+7. Pass the retrieved context to **Google Gemini** through LangChain.
+8. Display the generated answer along with the retrieved context.
 ## Run Locally
 
 ```bash
