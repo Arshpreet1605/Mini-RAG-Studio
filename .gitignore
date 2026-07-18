@@ -1,0 +1,21 @@
+# API Keys
+.env
+
+# Virtual Environment
+rag_env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Vector Database
+database/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
