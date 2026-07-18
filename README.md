@@ -1,12 +1,5 @@
-![Python](https://img.shields.io/badge/Python-3.13-blue)
-
-![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
-
-![LangChain](https://img.shields.io/badge/LangChain-RAG-green)
-
-![Gemini](https://img.shields.io/badge/Google-Gemini-orange)
-
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Python](https://img.shields.io/badge/Python-3.13-blue)    ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)   ![LangChain](https://img.shields.io/badge/LangChain-RAG-green)
+                            ![Gemini](https://img.shields.io/badge/Google-Gemini-orange) ![License](https://img.shields.io/badge/License-MIT-yellow)
 # 📄 Mini RAG Studio
 
 An interactive Retrieval-Augmented Generation (RAG) application that enables users to upload PDF documents and ask natural language questions using Google Gemini and LangChain.
